@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Administrativo - Las Violetas</title>
+
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin-body">
+
+    <header class="encabezado">
+        <div class="encabezado__logo">
+            <a href="index.html">
+                <img src="img/Logo2.png" alt="Logo" width="120">
+            </a>
+        </div>
+        <div class="titulo-panel">
+            <h2>GESTIÓN INTERNA</h2>
+        </div>
+        <nav class="encabezado__acciones">
+            <a href="index.html" class="item-usuario">
+                <span class="icono"><i class="fas fa-sign-out-alt"></i></span>
+                <span class="texto">Salir al Catálogo</span>
+            </a>
+        </nav>
+    </header>
+
+    <div class="contenedor-tienda">
+
+        <aside class="barra-lateral">
+            <nav class="categorias-nav">
+                <h3>Módulos</h3>
+                <ul>
+                    <li><a href="#" class="active"><i class="fas fa-box"></i> Inventario</a></li>
+                    <li><a href="#"><i class="fas fa-truck-loading"></i> Proveedores</a></li>
+                    <li><a href="#"><i class="fas fa-file-invoice-dollar"></i> Reportes</a></li>
+                    <li><a href="#"><i class="fas fa-user-shield"></i> Usuarios</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="contenido-principal">
+
+            <section class="admin-stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-boxes"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-label">Total Productos</span>
+                        <span class="stat-value">124</span>
+                    </div>
+                </div>
+                <div class="stat-card warning">
+                    <div class="stat-icon"><i class="fas fa-exclamation-circle"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-label">Stock Bajo</span>
+                        <span class="stat-value">8</span>
+                    </div>
+                </div>
+                <div class="stat-card success">
+                    <div class="stat-icon"><i class="fas fa-wallet"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-label">Ventas Hoy</span>
+                        <span class="stat-value">$210.500</span>
+                    </div>
+                </div>
+            </section>
+
+            <div class="admin-forms-container">
+
+                <section class="admin-seccion-card">
+                    <h3><i class="fas fa-plus-circle"></i> Registro de Producto</h3>
+                    <form action="#" class="form-admin-custom">
+                        <div class="form-row">
+                            <div class="form-grupo">
+                                <label>Nombre del Producto</label>
+                                <input type="text" placeholder="Ej: Arroz Diana 1kg" required>
+                            </div>
+                            <div class="form-grupo">
+                                <label>Categoría</label>
+                                <select>
+                                    <option>Lácteos</option>
+                                    <option>Víveres</option>
+                                    <option>Frutas/Verduras</option>
+                                    <option>Aseo</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-grupo">
+                                <label>Precio de Venta</label>
+                                <input type="number" placeholder="$ 0.00">
+                            </div>
+                            <div class="form-grupo">
+                                <label>Stock Inicial</label>
+                                <input type="number" placeholder="Cantidad">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-grupo">
+                                <label>Fecha de Vencimiento</label>
+                                <input type="date">
+                            </div>
+                            <div class="form-grupo">
+                                <label>Proveedor Asignado</label>
+                                <select>
+                                    <option>Alquería S.A.</option>
+                                    <option>Distribuciones Servinorte</option>
+                                    <option>Postobón</option>
+                                    <option>Alpina S.A.</option>
+                                    <option>Ses & Osiris</option>
+                                    <option>Candy House</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-primario-admin">Guardar en Inventario</button>
+                    </form>
+                </section>
+
+                <section class="admin-seccion-card">
+                    <h3><i class="fas fa-address-book"></i> Registro de Proveedor</h3>
+                    <form action="#" class="form-admin-custom">
+                        <div class="form-row">
+                            <div class="form-grupo">
+                                <label>Nombre de la Empresa</label>
+                                <input type="text" placeholder="Razón Social" required>
+                            </div>
+                            <div class="form-grupo">
+                                <label>NIT / RUT</label>
+                                <input type="text" placeholder="123.456.789-0">
+                            </div>
+                        </div>
+
+                        <div class="form-grupo">
+                            <label>Dirección de Despacho</label>
+                            <input type="text" placeholder="Calle, Carrera, Municipio...">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-grupo">
+                                <label>Teléfono Empresa</label>
+                                <input type="tel" placeholder="Fijo o Celular">
+                            </div>
+                            <div class="form-grupo">
+                                <label>Día de Visita</label>
+                                <select>
+                                    <option>Lunes</option>
+                                    <option>Martes</option>
+                                    <option>Miércoles</option>
+                                    <option>Jueves</option>
+                                    <option>Viernes</option>
+                                    <option>Sábado</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row"
+                            style="background: #f3e5f5; padding: 10px; border-radius: 8px; border: 1px dashed var(--color-primario);">
+                            <div class="form-grupo">
+                                <label style="color: var(--color-primario);">Nombre Representante</label>
+                                <input type="text" placeholder="Persona de contacto">
+                            </div>
+                            <div class="form-grupo">
+                                <label style="color: var(--color-primario);">Teléfono Representante</label>
+                                <input type="tel" placeholder="Celular directo">
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-secundario-admin">Registrar Nuevo Proveedor</button>
+                    </form>
+                </section>
+            </div>
+
+          
+    </div>
+    <div class="admin-table-container">
+    <section class="admin-seccion mt-4">
+        <h3><i class="fas fa-list"></i> Listado de Inventario</h3>
+        <div class="tabla-scroll">
+            <table class="tabla-admin">
+                <thead>
+                    <tr>
+                        <th>Ref</th>
+                        <th>Producto</th>
+                        <th>Categoría</th>
+                        <th>Estado</th>
+                        <th>Existencias</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#LV-01</td>
+                        <td>Leche Entera 1L</td>
+                        <td>Lácteos</td>
+                        <td><span class="badge badge-ok">Disponible</span></td>
+                        <td>45 Und</td>
+                        <td><button class="btn-edit"><i class="fas fa-pen"></i></button></td>
+                    </tr>
+                    <tr>
+                        <td>#LV-02</td>
+                        <td>Huevos AA x30</td>
+                        <td>Lácteos</td>
+                        <td><span class="badge badge-low">Crítico</span></td>
+                        <td>3 Und</td>
+                        <td><button class="btn-edit"><i class="fas fa-pen"></i></button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+    </div>
+
+    </main>
+    </div>
+
+</body>
+
+</html>

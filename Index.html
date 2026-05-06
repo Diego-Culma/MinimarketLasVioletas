@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimarket Las Violetas</title>
+
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+
+    <header class="encabezado">
+
+        <div class="encabezado__logo">
+            <a href="index.html">
+                <img src="img/Logo2.png" alt="Logotipo Minimarket Las Violetas" width="150">
+            </a>
+        </div>
+
+        <div class="encabezado__buscador">
+            <form action="#" method="GET" class="buscador-form">
+                <input type="search" name="busqueda" placeholder="¿Qué estás buscando?" aria-label="Buscar productos">
+                <button type="submit" aria-label="Botón buscar">
+                    <i class="fas fa-search"></i>
+                </button>
+            </form>
+        </div>
+
+        <nav class="encabezado__acciones">
+            <a href="admin.html" class="item-usuario">
+                <span class="icono"><i class="fas fa-user-cog"></i></span>
+                <span class="texto">Administración</span>
+            </a>
+            <a href="#" class="item-carrito">
+                <span class="icono"><i class="fas fa-shopping-cart"></i></span>
+                <span class="contador-carrito">0</span>
+            </a>
+        </nav>
+
+    </header>
+
+    <div class="contenedor-tienda">
+
+        <aside class="barra-lateral">
+            <div class="menu-rapido">
+                <a href="#" class="enlace-destacado">
+                    <i class="fas fa-fire"></i> Lo más buscado
+                </a>
+                <a href="#" class="enlace-destacado oferta">
+                    <i class="fas fa-bullhorn"></i> Ofertas de la Semana
+                </a>
+            </div>
+
+            <nav class="categorias-nav">
+                <h3>Categorías</h3>
+                <ul>
+                    <li><a href="#">🥛 Lácteos y Huevos</a></li>
+                    <li><a href="#">❄️ Congelados</a></li>
+                    <li><a href="#">🍦 Helados y Postres</a></li>
+                    <li><a href="#">🥤 Bebidas y Refrescos</a></li>
+                    <li><a href="#">🥫 Víveres y Despensa</a></li>
+                    <li><a href="#">🥦 Frutas y Verduras</a></li>
+                    <li><a href="#">🍫 Golosinas y Snacks</a></li>
+                    <li><a href="#">🧹 Hogar y Aseo</a></li>
+                    <li><a href="#">🧼 Cuidado Personal</a></li>
+                    <li><a href="#">🐶 Mascotas</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="contenido-principal">
+
+            <section class="seccion-carrusel mb-4">
+
+                <div id="carruselVioletas" class="carousel slide" data-bs-ride="carousel">
+
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carruselVioletas" data-bs-slide-to="0" class="active"
+                            aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carruselVioletas" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carruselVioletas" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                    </div>
+
+                    <div class="carousel-inner" style="border-radius: 8px; overflow: hidden;">
+
+                        <div class="carousel-item active">
+                            <img src="img/banner1.png" class="d-block w-100" alt="Promoción Aniversario">
+
+                            <div class="carousel-caption caption-esquina-derecha d-none d-md-block">
+                                <button class="btn-hero shadow-lg">Ver Detalles</button>
+
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="img/banner2.png" class="d-block w-100" alt="Promoción Puntos Dobles">
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="img/banner3.png" class="d-block w-100" alt="Otras Ofertas">
+                        </div>
+
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carruselVioletas"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carruselVioletas"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Siguiente</span>
+                    </button>
+                </div>
+
+            </section>
+
+            <section class="vitrina-destacada">
+                <h3>🔥 Recién llegados</h3>
+
+                <div class="grid-productos">
+
+                    <article class="producto-card">
+                        <figure class="contenedor-img">
+                            <img src="img/manzana.webp" alt="Manzana Roja" class="producto-img">
+                        </figure>
+                        <h4>Manzana Roja</h4>
+                        <p class="precio">$1.800 Und</p>
+                        <button class="btn-agregar">Agregar <i class="fas fa-cart-plus"></i></button>
+                    </article>
+
+                    <article class="producto-card">
+                        <figure class="contenedor-img">
+                            <img src="img/yogurt-alpina.webp" alt="Yogurt Alpina" class="producto-img">
+                        </figure>
+                        <h4>Yogurt Alpina Litro</h4>
+                        <p class="precio">$8.900 Und</p>
+                        <button class="btn-agregar">Agregar <i class="fas fa-cart-plus"></i></button>
+                    </article>
+
+                    <article class="producto-card">
+                        <figure class="contenedor-img">
+                            <img src="img/nectar-california.webp" alt="Nectar California" class="producto-img">
+                        </figure>
+                        <h4>Nectar California</h4>
+                        <p class="precio">$6.400 Caja</p>
+                        <button class="btn-agregar">Agregar <i class="fas fa-cart-plus"></i></button>
+                    </article>
+
+                    <article class="producto-card">
+                        <figure class="contenedor-img">
+                            <img src="img/atun-gustosito.png" alt="Atún Gustosito" class="producto-img">
+                        </figure>
+                        <h4>Atún Gustosito</h4>
+                        <p class="precio">$5.000 Lata</p>
+                        <button class="btn-agregar">Agregar <i class="fas fa-cart-plus"></i></button>
+                    </article>
+
+                    <article class="producto-card">
+                        <figure class="contenedor-img">
+                            <img src="img/queso-campesino.webp" alt="Queso Campesino" class="producto-img">
+                        </figure>
+                        <h4>Queso Campesino</h4>
+                        <p class="precio">$12.000 Libra</p>
+                        <button class="btn-agregar">Agregar <i class="fas fa-cart-plus"></i></button>
+                    </article>
+
+                    <article class="producto-card">
+                        <figure class="contenedor-img">
+                            <img src="img/pan-comapan.jpg" alt="Pan Comapan" class="producto-img">
+                        </figure>
+                        <h4>Pan Tajado Comapan</h4>
+                        <p class="precio">$5.600 Bolsa</p>
+                        <button class="btn-agregar">Agregar <i class="fas fa-cart-plus"></i></button>
+                    </article>
+
+                </div>
+            </section>
+
+            <section class="nuestras-marcas">
+                <h3>Nuestras Marcas</h3>
+                <div class="lista-marcas">
+                    <span class="marca">Coca-Cola</span>
+                    <span class="marca">Alpina</span>
+                    <span class="marca">Colombina</span>
+                    <span class="marca">Frito Lay</span>
+                    <span class="marca">Familia</span>
+                    <span class="marca">Crem Helado</span>
+                    <span class="marca">SuperRicas</span>
+                    <span class="marca">Postobón</span>
+                </div>
+            </section>
+
+            <section class="como-comprar">
+                <h3>¿Cómo pedir en línea?</h3>
+
+                <div class="pasos-grid">
+
+                    <div class="paso">
+                        <img src="img/paso1.png" alt="Paso 1: Regístrate" class="img-paso">
+
+                        <h4>Regístrate</h4>
+                        <p>Crea tu cuenta en segundos.</p>
+                    </div>
+
+                    <div class="paso">
+                        <img src="img/paso2.png" alt="Paso 2: Elige productos" class="img-paso">
+
+                        <h4>Elige</h4>
+                        <p>Agrega tus productos al carrito.</p>
+                    </div>
+
+                    <div class="paso">
+                        <img src="img/paso3.png" alt="Paso 3: Recibe tu pedido" class="img-paso">
+
+                        <h4>Recibe</h4>
+                        <p>Te lo llevamos a la puerta de tu casa.</p>
+                    </div>
+
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+    <a href="https://wa.me/573213638219" class="btn-flotante" target="_blank" aria-label="Escribir a WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer class="pie-pagina">
+
+        <div class="contenedor-pie-grid">
+
+            <div class="columna-pie">
+                <h3>Sobre Nosotros</h3>
+                <p>Minimarket Las Violetas. Tu tienda de confianza con los productos más frescos y la mejor atención del
+                    barrio.</p>
+                <p>¡5 años creciendo contigo!</p>
+            </div>
+
+            <div class="columna-pie">
+                <h3>Contacto</h3>
+                <ul class="lista-contacto">
+                    <li><i class="fas fa-map-marker-alt"></i> Autopista Norte Km 27, Vereda Roble Sur</li>
+                    <li><i class="fas fa-phone"></i> <a href="tel:+573213638219">321 363 82 19</a></li>
+                    <li><i class="fas fa-envelope"></i> <a
+                            href="mailto:contacto@lasvioletas.com">contacto@lasvioletas.com</a></li>
+                    <li><i class="fas fa-clock"></i> Lun - Dom: 6:00 AM - 8:00 PM</li>
+                </ul>
+            </div>
+
+            <div class="columna-pie">
+                <h3>Información</h3>
+                <ul class="enlaces-pie">
+                    <li><a href="#">Preguntas Frecuentes</a></li>
+                    <li><a href="#">Cómo comprar</a></li>
+                    <li><a href="#">Términos y Condiciones</a></li>
+                    <li><a href="#">Política de Privacidad</a></li>
+                </ul>
+            </div>
+
+            <div class="columna-pie">
+                <h3>Síguenos</h3>
+                <div class="redes-sociales">
+                    <a href="#" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i> Facebook</a>
+                    <a href="#" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i> Instagram</a>
+                </div>
+
+                <h3 class="titulo-pagos">Medios de Pago</h3>
+                <div class="medios-pago">
+                    <span class="pago-badge">Nequi</span>
+                    <span class="pago-badge">Daviplata</span>
+                    <span class="pago-badge">Efectivo</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="barra-copyright">
+            <p>&copy; 2025 Minimarket Las Violetas. Todos los derechos reservados.</p>
+            <p>Desarrollado por <strong>Diego Alexander Culma</strong>.</p>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
